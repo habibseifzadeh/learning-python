@@ -35,3 +35,4 @@ preds = np.argmax(predictions.predictions, axis=-1)
 
 metric = evaluate.load("glue", "mrpc")
 print(metric.compute(predictions=preds, references=predictions.label_ids))
+print("hello")
